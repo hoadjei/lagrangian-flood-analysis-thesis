@@ -209,3 +209,6 @@ __marimo__/
 #ignore datafiles
 *.nc
 *.zarr
+codes/**/figures/
+codes/**/results/
+.ipynb_checkpoints/
